@@ -1,0 +1,50 @@
+name: warranty_box
+description: WarrantyBox — ví bảo hành điện tử, camera-first.
+publish_to: "none"
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.14.0
+
+dependencies:
+  flutter:
+    sdk: flutter
+  material_ui: ^1.1.0
+  cupertino_icons: ^1.0.8
+  flutter_riverpod: ^3.5.0
+  sqflite: ^2.4.8
+  path: ^1.9.1
+  path_provider: ^2.1.7
+  image_picker: ^1.2.4
+  permission_handler: ^13.1.1
+  google_mlkit_text_recognition: ^1.0.3
+  flutter_local_notifications: ^23.2.0
+  timezone: ^0.11.2
+  intl: ^0.20.3
+  uuid: ^4.7.0
+  image: ^4.15.1
+  share_plus: ^13.3.1
+  shared_preferences: ^2.5.6
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/demo/
+    - assets/docs/
+  fonts:
+    - family: BeVietnamPro
+      fonts:
+        - asset: assets/fonts/BeVietnamPro-Regular.ttf
+        - asset: assets/fonts/BeVietnamPro-Medium.ttf
+          weight: 500
+        - asset: assets/fonts/BeVietnamPro-SemiBold.ttf
+          weight: 600
+        - asset: assets/fonts/BeVietnamPro-Bold.ttf
+          weight: 700
+        - asset: assets/fonts/BeVietnamPro-ExtraBold.ttf
+          weight: 800
